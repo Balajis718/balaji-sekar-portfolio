@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Balaji Sekar | Business Analyst</title>
-<meta name="description" content="Balaji Sekar &mdash; Business Analyst with 3+ years enterprise delivery experience, MSc Business Analytics (Distinction). Based in Guildford, Surrey, UK.">
-<meta property="og:title" content="Balaji Sekar | Business Analyst">
-<meta property="og:description" content="Business Analyst with 3+ years enterprise delivery experience across multi-country logistics programmes. MSc Business Analytics — Distinction.">
+<title>Balaji Sekar | Business Analyst &amp; QA Engineer</title>
+<meta name="description" content="Balaji Sekar &mdash; Business Analyst and QA Engineer with 3+ years enterprise delivery experience, MSc Business Analytics (Distinction). Based in Guildford, Surrey, UK.">
+<meta property="og:title" content="Balaji Sekar | Business Analyst &amp; QA Engineer">
+<meta property="og:description" content="Business Analyst and QA Engineer with 3+ years enterprise delivery experience across multi-country logistics programmes. MSc Business Analytics — Distinction.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="OG_IMAGE_URL_PLACEHOLDER">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Balaji Sekar | Business Analyst">
-<meta name="twitter:description" content="Business Analyst with 3+ years enterprise delivery experience. MSc Business Analytics — Distinction. Open to UK opportunities.">
+<meta name="twitter:title" content="Balaji Sekar | Business Analyst &amp; QA Engineer">
+<meta name="twitter:description" content="Business Analyst and QA Engineer with 3+ years enterprise delivery experience. MSc Business Analytics — Distinction. Open to UK opportunities.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a1628'/%3E%3Ctext x='50' y='68' font-family='Arial,sans-serif' font-size='48' font-weight='800' fill='%23f0a500' text-anchor='middle'%3EBS%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -25,7 +25,7 @@
 --glow:rgba(240,165,0,0.2);--glow2:rgba(240,165,0,0.08);
 }
 html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--navy);color:var(--text);overflow-x:hidden;cursor:none}
+body{font-family:'DM Sans',sans-serif;background:var(--navy);color:var(--text);overflow-x:hidden}
 ::-webkit-scrollbar{width:4px}
 ::-webkit-scrollbar-track{background:var(--navy2)}
 ::-webkit-scrollbar-thumb{background:var(--amber);border-radius:2px}
@@ -41,7 +41,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--navy);color:var(--text);o
 .loader-logo{font-family:'Syne',sans-serif;font-size:80px;font-weight:800;color:var(--amber);letter-spacing:-4px;line-height:1;margin-bottom:8px}
 .loader-sub{font-family:'DM Mono',monospace;font-size:12px;color:var(--text3);letter-spacing:4px;text-transform:uppercase;margin-bottom:40px}
 .loader-track{width:180px;height:2px;background:rgba(240,165,0,0.15);border-radius:1px;overflow:hidden}
-.loader-fill{height:100%;width:0;background:var(--amber);border-radius:1px;transition:width 1.6s cubic-bezier(.4,0,.2,1)}
+.loader-fill{height:100%;width:0;background:var(--amber);border-radius:1px;transition:width .3s cubic-bezier(.4,0,.2,1)}
 
 /* DYNAMIC BG */
 #bg-canvas{position:fixed;inset:0;z-index:0;pointer-events:none}
@@ -96,9 +96,9 @@ section{position:relative;z-index:2}
 .badge-open{border-color:rgba(240,165,0,0.4);color:var(--amber)}
 .badge-visa{border-color:rgba(200,192,180,0.3);color:var(--text2)}
 .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
-.btn-amber{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;background:var(--amber);color:var(--navy);font-weight:600;font-size:14px;text-decoration:none;border-radius:4px;transition:all .3s;border:none;cursor:none}
+.btn-amber{display:inline-flex;align-items:center;gap:10px;padding:14px 32px;background:var(--amber);color:var(--navy);font-weight:600;font-size:14px;text-decoration:none;border-radius:4px;transition:all .3s;border:none}
 .btn-amber:hover{background:var(--amber2);transform:translateY(-2px);box-shadow:0 16px 40px rgba(240,165,0,0.3)}
-.btn-ghost{display:inline-flex;align-items:center;gap:10px;padding:13px 32px;border:1px solid var(--border2);color:var(--text);font-size:14px;text-decoration:none;border-radius:4px;transition:all .3s;cursor:none}
+.btn-ghost{display:inline-flex;align-items:center;gap:10px;padding:13px 32px;border:1px solid var(--border2);color:var(--text);font-size:14px;text-decoration:none;border-radius:4px;transition:all .3s}
 .btn-ghost:hover{border-color:var(--amber);color:var(--amber);background:var(--amber-dim)}
 
 /* HERO STATS CARD */
@@ -401,13 +401,22 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
   .exp-track{flex-wrap:wrap;width:auto}
   .exp-card{width:100%}
 }
+/* ACCESSIBILITY */
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+.modal-close,.form-modal-close,.cert-modal-close{transition-property:background-color,border-color,color,transform}
+@media (hover:none),(pointer:coarse){#cursor-dot,#cursor-ring,#spotlight{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  #bg-canvas,#cursor-dot,#cursor-ring,#spotlight{display:none}
+  .reveal,.proj-card,.edu-card{opacity:1!important;transform:none!important}
+}
 </style>
 </head>
 <body>
 
 <div id="spotlight"></div>
-<div id="cursor-dot"></div>
-<div id="cursor-ring"></div>
+<div id="cursor-dot" aria-hidden="true"></div>
+<div id="cursor-ring" aria-hidden="true"></div>
 
 <div id="scroll-progress"></div>
 
@@ -422,7 +431,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
   <span class="role-ticker-text">Open to <span id="ticker-role">Business Analyst</span> roles</span>
 </div>
 
-<canvas id="bg-canvas"></canvas>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
 <div class="orb-layer">
   <div class="orb orb1"></div>
   <div class="orb orb2"></div>
@@ -432,13 +441,13 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
 <div class="mesh-grid"></div>
 
 <!-- PROJECT MODAL -->
-<div id="modal-overlay" role="dialog" aria-modal="true">
+<div id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
   <div class="modal-box" id="modal-box">
     <button class="modal-close" id="modal-close" aria-label="Close">&#x2715;</button>
     <div class="modal-num" id="modal-num"></div>
     <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px">
       <div class="modal-title" id="modal-title" style="margin-bottom:0"></div>
-      <a id="modal-github" href="#" target="_blank" style="display:none;color:var(--amber);flex-shrink:0" aria-label="View on GitHub">
+      <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer" style="display:none;color:var(--amber);flex-shrink:0" aria-label="View on GitHub">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013.01-.4c1.02 0 2.05.14 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.02 2.89-.02 3.29 0 .32.22.7.83.58C20.57 21.79 24 17.29 24 12c0-6.63-5.37-12-12-12z"/></svg>
       </a>
     </div>
@@ -453,7 +462,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
 </div>
 
 <!-- CONTACT FORM MODAL -->
-<div id="form-modal-overlay" role="dialog" aria-modal="true">
+<div id="form-modal-overlay" role="dialog" aria-modal="true" aria-label="Send a message">
   <div class="form-modal-box">
     <button class="form-modal-close" id="form-modal-close" aria-label="Close">&#x2715;</button>
     <div class="form-modal-icon">&#x2709;</div>
@@ -461,20 +470,20 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
     <div class="form-modal-sub">Fill in your details below and I'll get back to you as soon as possible.</div>
     <form id="contact-form" action="https://formspree.io/f/mwvgnwee" method="POST">
       <div class="form-field">
-        <label class="form-label">Your Name</label>
-        <input class="form-input" type="text" name="name" required placeholder="Jane Smith">
+        <label class="form-label" for="cf-name">Your Name</label>
+        <input class="form-input" id="cf-name" type="text" name="name" autocomplete="name" required placeholder="Jane Smith">
       </div>
       <div class="form-field">
-        <label class="form-label">Your Email</label>
-        <input class="form-input" type="email" name="email" required placeholder="jane@company.com">
+        <label class="form-label" for="cf-email">Your Email</label>
+        <input class="form-input" id="cf-email" type="email" name="email" autocomplete="email" required placeholder="jane@company.com">
       </div>
       <div class="form-field">
-        <label class="form-label">Subject</label>
-        <input class="form-input" type="text" name="subject" required placeholder="Role opportunity at...">
+        <label class="form-label" for="cf-subject">Subject</label>
+        <input class="form-input" id="cf-subject" type="text" name="subject" required placeholder="Role opportunity at...">
       </div>
       <div class="form-field">
-        <label class="form-label">Message</label>
-        <textarea class="form-textarea" name="message" required placeholder="I'd like to discuss..."></textarea>
+        <label class="form-label" for="cf-message">Message</label>
+        <textarea class="form-textarea" id="cf-message" name="message" required placeholder="I'd like to discuss..."></textarea>
       </div>
       <button type="submit" class="form-submit" id="form-submit-btn">&#x27A4; &nbsp;Send Message</button>
       <div class="form-status" id="form-status"></div>
@@ -483,7 +492,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
 </div>
 
 <!-- CERTIFICATE MODAL -->
-<div id="cert-modal-overlay" role="dialog" aria-modal="true">
+<div id="cert-modal-overlay" role="dialog" aria-modal="true" aria-label="Certificate">
   <div class="cert-modal-box">
     <button class="cert-modal-close" id="cert-modal-close" aria-label="Close">&#x2715;</button>
     <img id="cert-modal-img" src="" alt="Certificate">
@@ -502,18 +511,18 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
     <li><a href="#contact">Contact</a></li>
   </ul>
   <button class="nav-cta" id="nav-hire-btn" style="background:none;cursor:pointer">Hire Me</button>
-  <button class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
 </nav>
 
 <div id="section-dots">
-  <a class="s-dot active" href="#hero" data-section="hero"></a>
-  <a class="s-dot" href="#about" data-section="about"></a>
-  <a class="s-dot" href="#skills" data-section="skills"></a>
-  <a class="s-dot" href="#experience" data-section="experience"></a>
-  <a class="s-dot" href="#projects" data-section="projects"></a>
-  <a class="s-dot" href="#education" data-section="education"></a>
-  <a class="s-dot" href="#testimonials" data-section="testimonials"></a>
-  <a class="s-dot" href="#contact" data-section="contact"></a>
+  <a class="s-dot active" href="#hero" data-section="hero" aria-label="Go to hero section"></a>
+  <a class="s-dot" href="#about" data-section="about" aria-label="Go to about section"></a>
+  <a class="s-dot" href="#skills" data-section="skills" aria-label="Go to skills section"></a>
+  <a class="s-dot" href="#experience" data-section="experience" aria-label="Go to experience section"></a>
+  <a class="s-dot" href="#projects" data-section="projects" aria-label="Go to projects section"></a>
+  <a class="s-dot" href="#education" data-section="education" aria-label="Go to education section"></a>
+  <a class="s-dot" href="#testimonials" data-section="testimonials" aria-label="Go to testimonials section"></a>
+  <a class="s-dot" href="#contact" data-section="contact" aria-label="Go to contact section"></a>
 </div>
 
 <!-- HERO -->
@@ -531,15 +540,16 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
         <div class="hero-typewriter reveal">
           <span id="typed-text" class="typed"></span><span class="cursor-blink"></span>
         </div>
-        <p class="hero-desc reveal">Business Analyst with 3+ years of enterprise delivery experience across multi-country logistics programmes. MSc Business Analytics &mdash; Distinction. Based in Guildford, Surrey.</p>
+        <p class="hero-desc reveal">Business Analyst and QA Engineer with 3+ years of enterprise delivery experience across multi-country logistics programmes. MSc Business Analytics &mdash; Distinction. Based in Guildford, Surrey.</p>
         <div class="hero-badges reveal">
           <span class="badge-pill badge-open">&#11044; Open to Opportunities</span>
-          <span class="badge-pill badge-visa">Full UK Right to Work</span>
-          <span class="badge-pill badge-visa">No Sponsorship Required</span>
+          <span class="badge-pill badge-visa">Graduate Visa &middot; Right to Work until May 2028</span>
+          <span class="badge-pill badge-visa">No Sponsorship Needed until then</span>
         </div>
         <div class="hero-actions reveal">
           <a href="#experience" class="btn-amber">View Experience &nbsp;&rarr;</a>
-          <a href="CV_FILE_URL_PLACEHOLDER.pdf" download class="btn-ghost">&#x2913; Download CV</a>
+          <!-- Download CV: hidden until a CV is chosen. Upload the PDF to the repo and restore this line with its file name.
+          <a href="CV_FILE_URL_PLACEHOLDER.pdf" download class="btn-ghost">&#x2913; Download CV</a> -->
           <a href="#contact" class="btn-ghost">Let's Talk</a>
         </div>
       </div>
@@ -606,8 +616,8 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
         <div class="fact-row">
           <div class="fact-icon">&#x2705;</div>
           <div>
-            <div class="fact-title">Full Right to Work in the UK</div>
-            <div class="fact-sub">Graduate Route Visa &middot; No employer sponsorship needed</div>
+            <div class="fact-title">Right to Work in the UK until May 2028</div>
+            <div class="fact-sub">Graduate Route Visa &middot; No sponsorship needed until then</div>
           </div>
         </div>
       </div>
@@ -655,24 +665,27 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
           <span class="tc pro">Advanced Excel</span>
           <span class="tc pro">Kibana</span>
           <span class="tc pro">Elasticsearch</span>
-          <span class="tc pro">RStudio</span>
-          <span class="tc pro">SAS</span>
-          <span class="tc pro">Stata</span>
+          <span class="tc">RStudio</span>
+          <span class="tc">Qualtrics</span>
+          <span class="tc">SAS</span>
+          <span class="tc">Stata</span>
           <span class="tc">Power BI</span>
           <span class="tc">Python</span>
         </div>
         <div class="proj-click-hint">&#x25B6; Click to explore</div>
       </div>
       <div class="bento-card bc-third reveal reveal-delay-1" data-skill="3">
-        <div class="bento-tag">Delivery Tools</div>
+        <div class="bento-tag">Testing &amp; Delivery Tools</div>
         <div class="tool-chips">
           <span class="tc pro">Jira</span>
           <span class="tc pro">Confluence</span>
           <span class="tc pro">SharePoint</span>
           <span class="tc pro">GitHub</span>
           <span class="tc pro">Jenkins</span>
+          <span class="tc pro">Selenium (C#)</span>
           <span class="tc pro">Postman</span>
-          <span class="tc">Selenium</span>
+          <span class="tc pro">SoapUI</span>
+          <span class="tc pro">ServiceNow</span>
         </div>
         <div class="proj-click-hint">&#x25B6; Click to explore</div>
       </div>
@@ -691,12 +704,12 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
       <div class="bento-card bc-half reveal" data-skill="5">
         <div class="bento-tag">Defect Reduction</div>
         <div class="big-number">35&ndash;40%</div>
-        <div class="big-sub">Reduction in defect rates across 3&ndash;4 integrated applications via structured test automation</div>
+        <div class="big-sub">Reduction in defect rates across 3&ndash;4 integrated applications, achieved as part of the team through defect investigation, root cause analysis and test automation</div>
         <div class="proj-click-hint">&#x25B6; Click to explore</div>
       </div>
       <div class="bento-card bc-half reveal reveal-delay-1" data-skill="6">
         <div class="bento-tag">Research Depth</div>
-        <div class="big-number" data-count="150" data-suffix="+">0+</div>
+        <div class="big-number" data-count="140" data-suffix="+">0+</div>
         <div class="big-sub">Respondents in MSc dissertation. Applied regression, mediation and moderation analysis in RStudio</div>
         <div class="proj-click-hint">&#x25B6; Click to explore</div>
       </div>
@@ -716,17 +729,18 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
     <div class="exp-track">
       <div class="exp-card" data-exp="0">
         <div class="exp-period">Nov 2021 &ndash; Jan 2025 &nbsp;&middot;&nbsp; India</div>
-        <div class="exp-role">Software Quality Engineer<br><span style="font-size:15px;font-weight:500;color:var(--text2)">Business Analysis &amp; Delivery Focus</span></div>
+        <div class="exp-role">Software Quality Engineer</div>
         <div class="exp-company">Infosys Limited &nbsp;&middot;&nbsp; Client: XPO Logistics Europe</div>
         <div class="exp-ctx">Embedded within XPO Logistics Europe, supporting enterprise logistics and order management platform delivery across UK, France, and Spain. Worked across requirements capture, process analysis, testing, and stakeholder coordination throughout 40+ Agile sprint cycles.</div>
         <ul class="exp-bullets">
-          <li>Supported requirements gathering across four operational workflow areas, translating business needs into user stories and acceptance criteria.</li>
+          <li>Supported requirements gathering when covering a colleague&rsquo;s production testing and in migration flow-mapping meetings, translating business needs into user stories and acceptance criteria.</li>
           <li>Contributed to AS-IS / TO-BE process mapping across 15&ndash;20 integrated supply chain workflows.</li>
           <li>Participated in Agile ceremonies across 40+ sprint cycles, helping prioritise and validate requirements.</li>
           <li>Supported UAT coordination &mdash; writing test scenarios, tracking defects, validating solutions pre go-live.</li>
           <li>Led root cause analysis during a critical security-driven migration, resolving an undocumented system dependency.</li>
           <li>Analysed operational data using SQL, Kibana, and Elasticsearch for evidence-based prioritisation.</li>
-          <li>Reduced defect rates by 35&ndash;40% across 3&ndash;4 integrated applications via test automation.</li>
+          <li>Reduced defect rates by 35&ndash;40% across 3&ndash;4 integrated applications, working as part of the team, through defect investigation, root cause analysis and test automation.</li>
+          <li>After moving to the integration team, led automation for three other teams, and mentored junior colleagues on test design and automation.</li>
         </ul>
         <div class="proj-click-hint">&#x25B6; Click for full role detail</div>
       </div>
@@ -743,7 +757,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
       <div class="exp-card" style="border-style:dashed;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0.5">
         <div style="font-family:'DM Mono',monospace;font-size:11px;color:var(--amber);letter-spacing:3px;margin-bottom:12px">NEXT CHAPTER</div>
         <div style="font-family:'Syne',sans-serif;font-size:24px;font-weight:800;margin-bottom:8px">Your Team?</div>
-        <div style="font-size:14px;color:var(--text2);margin-bottom:24px;line-height:1.6">Open to BA, Data Analyst,<br>and Associate Consultant roles</div>
+        <div style="font-size:14px;color:var(--text2);margin-bottom:24px;line-height:1.6">Open to BA, Data Analyst, QA<br>and Associate Consultant roles</div>
         <a href="#contact" class="btn-amber" style="font-size:13px;padding:10px 24px">Get in Touch</a>
       </div>
     </div>
@@ -766,8 +780,8 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
         <div class="proj-card-accent"></div>
         <div class="proj-num">01 &mdash; Dissertation</div>
         <div class="proj-title">AI Trust in Financial Services</div>
-        <div class="proj-desc">MSc dissertation examining how transparency and perceived control shape user trust and engagement with AI-driven digital financial systems across 150+ respondents.</div>
-        <div class="proj-tags"><span class="ptag">RStudio</span><span class="ptag">Regression</span><span class="ptag">Mediation</span><span class="ptag">150+ Respondents</span></div>
+        <div class="proj-desc">MSc dissertation examining how transparency and perceived control shape user trust and engagement with AI-driven digital financial systems across 140+ respondents.</div>
+        <div class="proj-tags"><span class="ptag">RStudio</span><span class="ptag">Regression</span><span class="ptag">Mediation</span><span class="ptag">140+ Respondents</span></div>
         <div class="proj-click-hint">&#x25B6; Click to explore</div>
       </div>
       <div class="proj-card" data-proj="1">
@@ -783,7 +797,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
         <div class="proj-num">03 &mdash; Incident Analysis</div>
         <div class="proj-title">Security Migration Root Cause Analysis</div>
         <div class="proj-desc">Led structured root cause analysis during a critical security-driven system migration, identifying an undocumented dependency causing release blockage.</div>
-        <div class="proj-tags"><span class="ptag">Root Cause Analysis</span><span class="ptag">Kibana</span><span class="ptag">Elasticsearch</span></div>
+        <div class="proj-tags"><span class="ptag">Root Cause Analysis</span><span class="ptag">Flow Mapping</span><span class="ptag">Confluence</span></div>
         <div class="proj-click-hint">&#x25B6; Click to explore</div>
       </div>
       <div class="proj-card" data-proj="3">
@@ -826,7 +840,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
         <div class="edu-year">Feb 2025 &ndash; Feb 2026</div>
         <div class="edu-degree">MSc Business Analytics</div>
         <div class="edu-school">University of Surrey &middot; Guildford, UK</div>
-        <div class="edu-detail">Dissertation on AI trust in financial services using regression, mediation, moderation and robustness checks in RStudio across 150+ respondents. Tools: RStudio, SQL, Python, Excel, Stata, SAS.</div>
+        <div class="edu-detail">Dissertation on AI trust in financial services using regression, mediation, moderation and robustness checks in RStudio across 140+ respondents. Survey built in Qualtrics. Tools: RStudio, Qualtrics, SAS, Stata.</div>
         <span class="edu-badge">Distinction &middot; 73.83%</span>
         <div class="proj-click-hint">&#x25B6; Click for full detail</div>
       </div>
@@ -882,23 +896,16 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
     <div class="testi-grid">
       <div class="testi-card reveal">
         <div class="testi-quote-mark">&#x201C;</div>
-        <div class="testi-text">TESTIMONIAL_TEXT_PLACEHOLDER &mdash; add a quote here from a manager, professor, or colleague once available.</div>
-        <div class="testi-person">
-          <div class="testi-avatar">XX</div>
-          <div>
-            <div class="testi-name">Name Placeholder</div>
-            <div class="testi-role">Role &middot; Company</div>
-          </div>
+        <div class="testi-text">
+          <p style="margin-bottom:14px">I had the opportunity to work with Balaji at Infosys, and he consistently demonstrated a strong sense of ownership and commitment to quality. He takes complete responsibility for end-to-end testing, ensuring every phase is executed thoroughly and with great attention to detail.</p>
+          <p style="margin-bottom:14px">One of Balaji's greatest strengths is his deep understanding of business requirements, which enables him to identify critical scenarios and uncover edge cases that are often overlooked. His analytical approach has helped the team prevent potential production issues on multiple occasions.</p>
+          <p>He is also an excellent communicator, always providing timely and clear updates to stakeholders, making collaboration smooth and effective. Balaji is a dependable team player who is dedicated to delivering high-quality outcomes. I highly recommend him to any team looking for a skilled and reliable professional.</p>
         </div>
-      </div>
-      <div class="testi-card reveal reveal-delay-1">
-        <div class="testi-quote-mark">&#x201C;</div>
-        <div class="testi-text">TESTIMONIAL_TEXT_PLACEHOLDER &mdash; add a second quote here whenever you have one ready.</div>
         <div class="testi-person">
-          <div class="testi-avatar">XX</div>
+          <div class="testi-avatar">AN</div>
           <div>
-            <div class="testi-name">Name Placeholder</div>
-            <div class="testi-role">Role &middot; Company</div>
+            <div class="testi-name">Anu Nainan</div>
+            <div class="testi-role">.NET Technical Lead &middot; Senior colleague at Infosys &middot; <a href="https://linkedin.com/in/balajisekar7" target="_blank" rel="noopener noreferrer" style="color:var(--amber)">Recommendation on LinkedIn</a></div>
           </div>
         </div>
       </div>
@@ -912,7 +919,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
     <div class="contact-inner">
       <div>
         <h2 class="contact-heading reveal">Let's work<br><em>together.</em></h2>
-        <p class="contact-body reveal">Open to Business Analyst, Data Analyst, Associate Consultant and Product Owner roles across the UK. Full right to work &mdash; no sponsorship needed.</p>
+        <p class="contact-body reveal">Open to Business Analyst, Data Analyst, QA Engineer, Associate Consultant and Product Owner roles across the UK. Graduate visa with right to work until May 2028 &mdash; no sponsorship needed until then.</p>
         <button class="btn-send-message reveal" id="open-contact-form">
           <span class="btn-send-icon">&#x2709;</span>
           <span>Send a Message</span>
@@ -924,20 +931,22 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
             <div><div class="cc-label">Email</div><div class="cc-val">balajisj718@gmail.com</div></div>
             <span class="cc-copy-tip">Click to copy</span>
           </a>
+          <!-- Phone hidden for now.
           <a href="tel:+447887154074" class="contact-card cc-copyable" data-copy="+447887154074">
             <div class="cc-icon">&#x1F4F1;</div>
             <div><div class="cc-label">Phone</div><div class="cc-val">+44 7887 154074</div></div>
             <span class="cc-copy-tip">Click to copy</span>
           </a>
-          <a href="https://linkedin.com/in/balajisekar7" target="_blank" class="contact-card">
+          -->
+          <a href="https://linkedin.com/in/balajisekar7" target="_blank" rel="noopener noreferrer" class="contact-card">
             <div class="cc-icon">&#x1F517;</div>
             <div><div class="cc-label">LinkedIn</div><div class="cc-val">linkedin.com/in/balajisekar7</div></div>
           </a>
-          <a href="GITHUB_URL_PLACEHOLDER" target="_blank" class="contact-card">
+          <a href="https://github.com/Balajis718" target="_blank" rel="noopener noreferrer" class="contact-card">
             <div class="cc-icon">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013.01-.4c1.02 0 2.05.14 3.01.4 2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.02 2.89-.02 3.29 0 .32.22.7.83.58C20.57 21.79 24 17.29 24 12c0-6.63-5.37-12-12-12z"/></svg>
             </div>
-            <div><div class="cc-label">GitHub</div><div class="cc-val">github.com/yourusername</div></div>
+            <div><div class="cc-label">GitHub</div><div class="cc-val">github.com/Balajis718</div></div>
           </a>
           <div class="contact-card">
             <div class="cc-icon">&#x1F4CD;</div>
@@ -949,15 +958,17 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
         <div class="avail-card">
           <div class="avail-pulse"></div>
           <div class="avail-title">Currently Available</div>
-          <div class="avail-sub">Actively seeking permanent or fixed-term roles across the UK. No sponsorship required.</div>
+          <div class="avail-sub">Actively seeking permanent or fixed-term roles across the UK. Graduate visa valid until May 2028; no sponsorship needed until then.</div>
           <div class="avail-tags">
             <span class="avail-tag">Business Analyst</span>
             <span class="avail-tag">Data Analyst</span>
+            <span class="avail-tag">QA Engineer</span>
+            <span class="avail-tag">Test Analyst</span>
             <span class="avail-tag">Associate Consultant</span>
             <span class="avail-tag">Product Owner</span>
           </div>
           <div class="avail-note">
-            <div class="avail-note-row"><span class="avail-note-icon">&#x1F4BC;</span> Target: &pound;35,000 &ndash; &pound;45,000</div>
+            <div class="avail-note-row"><span class="avail-note-icon">&#x1F4BC;</span> Target: Open to discussion</div>
             <div class="avail-note-row">Hybrid or On-site &middot; UK-wide</div>
           </div>
         </div>
@@ -968,7 +979,7 @@ footer{padding:40px 60px;border-top:1px solid var(--border);display:flex;justify
 
 <footer>
   <div class="footer-logo">Balaji Sekar</div>
-  <div class="footer-copy" id="footer-copy-text">Guildford, Surrey &nbsp;&middot;&nbsp; 2026 &nbsp;&middot;&nbsp; Last updated <span id="last-updated"></span></div>
+  <div class="footer-copy" id="footer-copy-text">Guildford, Surrey &nbsp;&middot;&nbsp; 2026 &nbsp;&middot;&nbsp; Last updated December 2026</div>
 </footer>
 
 <script>
@@ -977,28 +988,28 @@ const projects=[
   {
     num:'01 — Dissertation',
     title:'AI Trust in Financial Services',
-    body:'MSc dissertation investigating how transparency and perceived control influence user trust and behavioural engagement with AI-driven digital financial systems. The study applied a quantitative mixed-methods approach using a structured survey across 150+ respondents, with data analysed entirely in RStudio.',
+    body:'MSc dissertation investigating how transparency and perceived control influence user trust and behavioural engagement with AI-driven digital financial systems. The study applied a quantitative mixed-methods approach using a structured survey across 140+ respondents, with data analysed entirely in RStudio.',
     highlights:[
-      'Designed and distributed a structured survey to 150+ respondents across diverse demographics',
+      'Designed and distributed a structured survey in Qualtrics to 140+ respondents across diverse demographics',
       'Applied multiple regression, mediation analysis, and moderation analysis to test hypotheses',
       'Conducted robustness checks to validate findings and rule out confounding variables',
       'Translated complex statistical outputs into clear, structured reports for non-technical audiences',
       'Achieved Distinction (73.83%) — the highest grade classification at the University of Surrey'
     ],
-    tags:['RStudio','Multiple Regression','Mediation Analysis','Moderation Analysis','Robustness Checks','Survey Design','Statistical Reporting','MSc Dissertation'],
-    github:null
+    tags:['RStudio','Qualtrics','Multiple Regression','Mediation Analysis','Moderation Analysis','Robustness Checks','Survey Design','Statistical Reporting','MSc Dissertation'],
+    github:'https://github.com/Balajis718/ai-financial-services-trust'
   },
   {
     num:'02 — Enterprise Delivery',
     title:'XPO Logistics EU Platform Delivery',
     body:'Embedded within XPO Logistics Europe through Infosys Limited, supporting end-to-end Agile delivery of enterprise logistics and order management platforms across the UK, France, and Spain. Worked across all phases of the delivery lifecycle across 40+ sprint cycles spanning Nov 2021 to Jan 2025.',
     highlights:[
-      'Supported requirements gathering and documentation across four operational workflow areas',
+      'Supported requirements gathering when covering a colleague’s production testing and in migration flow-mapping meetings',
       'Translated complex business needs into clear user stories and acceptance criteria for engineering teams',
       'Contributed to AS-IS / TO-BE process mapping across 15–20 integrated supply chain workflows',
       'Participated in Agile ceremonies — sprint planning, backlog refinement, retrospectives — for 40+ cycles',
       'Supported UAT coordination including test scenario writing, defect tracking, and pre-go-live validation',
-      'Coordinated with operational, finance, and IT stakeholders across three European markets'
+      'Coordinated 4–6 teams per sprint, including product owners and developers, across three European markets'
     ],
     tags:['Agile','Scrum','Requirements Gathering','User Stories','Acceptance Criteria','Process Mapping','UAT','Stakeholder Management','SQL','Jira','Confluence','SAP ERP'],
     github:null
@@ -1009,13 +1020,13 @@ const projects=[
     body:'During a critical security-driven system migration at XPO Logistics Europe, a release was blocked due to an undocumented system dependency that had not been captured in any existing documentation. Led a structured root cause analysis to identify, evidence, and resolve the issue rapidly.',
     highlights:[
       'Identified an undocumented inter-system dependency causing unexpected release failures',
-      'Used Kibana and Elasticsearch to interrogate system logs and trace the dependency chain',
+      'Found it while mapping the systems in each integration flow alongside the lead, documenting the flows as diagrams in Confluence',
       'Produced a clear written root cause report with evidence and remediation recommendation',
       'Facilitated rapid stakeholder alignment across engineering and operations teams',
       'Resolution enabled the migration to proceed within the planned delivery window',
-      'Outcome led to updated documentation standards across the programme'
+      'Gave QA sign-off once the affected application was pointed to a lower environment; the migration completed with 4 weeks of monitoring and no issues'
     ],
-    tags:['Root Cause Analysis','Kibana','Elasticsearch','SQL','Incident Management','Stakeholder Alignment','Technical Documentation','System Migration'],
+    tags:['Root Cause Analysis','Flow Mapping','Confluence','SQL','Incident Management','Stakeholder Alignment','Technical Documentation','System Migration'],
     github:null
   },
   {
@@ -1023,21 +1034,21 @@ const projects=[
     title:'Crack Detection via CNN',
     body:'Co-authored peer-reviewed academic research on automated surface crack detection using Convolutional Neural Networks (CNN). Published in Springer Lecture Notes in Networks and Systems, Vol. 339, 2022. The research applied deep learning to a practical civil engineering inspection problem.',
     highlights:[
-      'Co-authored alongside four academic researchers at Ramco Institute of Technology',
+      'One of six co-authors: Venkatesh R., Vignesh Saravanan K., Aswin V.R., Balaji S., Amudhan K. and Rajakarunakaran S.',
       'Applied CNN architecture to classify surface crack patterns in structural materials',
       'Achieved publication in Springer Lecture Notes in Networks and Systems — peer-reviewed',
       'DOI: 10.1007/978-981-16-7018-3_18',
       'Demonstrates cross-disciplinary capability spanning engineering and machine learning'
     ],
     tags:['Convolutional Neural Networks','Deep Learning','Image Classification','Python','Academic Research','Springer Publication','Mechanical Engineering'],
-    github:'GITHUB_REPO_URL_PLACEHOLDER_CRACK_DETECTION'
+    github:null // add the repo URL here once the code is on GitHub
   },
   {
     num:'05 — Automation',
     title:'Test Automation — 35–40% Defect Reduction',
     body:'Designed and implemented a structured test automation framework across 3–4 integrated logistics applications at XPO Logistics Europe, using Selenium with C# and Jenkins CI/CD. The initiative significantly reduced manual testing effort and enabled earlier defect detection across the delivery pipeline.',
     highlights:[
-      'Reduced defect rates by 35–40% across 3–4 integrated applications through automated test coverage',
+      'Reduced defect rates by 35–40% across 3–4 integrated applications, working as part of the team, through automated test coverage',
       'Reduced manual testing effort by approximately 40% through automation of regression suites',
       'Built reusable Selenium test scripts in C# targeting logistics order management workflows',
       'Integrated automated test execution into Jenkins CI/CD pipelines for continuous validation',
@@ -1045,7 +1056,7 @@ const projects=[
       'Contributed to improved release confidence and reduced go-live risk across sprint cycles'
     ],
     tags:['Selenium','C#','Jenkins','CI/CD','Test Automation','Regression Testing','GitHub','Defect Management','Agile'],
-    github:'GITHUB_REPO_URL_PLACEHOLDER_TEST_AUTOMATION'
+    github:null // Infosys client work: no public repo
   },
   {
     num:'06 — Analytics',
@@ -1053,12 +1064,12 @@ const projects=[
     body:'Completed the SAS Academic Specialization in Data Mining and Text Analytics through Surrey Business School at the University of Surrey in February 2026. The certification builds structured machine learning and text analytics capability on top of the MSc Business Analytics programme.',
     highlights:[
       'Completed SAS Data Mining and Text Analytics modules through Surrey Business School',
-      'Covered supervised and unsupervised learning techniques in SAS Enterprise Miner',
-      'Applied text mining and natural language processing concepts using SAS Text Miner',
-      'Certification complements MSc dissertation analytical work using RStudio and Stata',
+      'Covered data mining techniques in SAS',
+      'Covered text analytics techniques in SAS',
+      'Complements the MSc dissertation analysis in RStudio and coursework in Stata',
       'Adds a professionally recognised analytics credential to the academic profile'
     ],
-    tags:['SAS','SAS Enterprise Miner','Data Mining','Text Mining','Supervised Learning','Unsupervised Learning','NLP','Machine Learning','Certification'],
+    tags:['SAS','Data Mining','Text Analytics','Certification'],
     github:null
   }
 ];
@@ -1070,16 +1081,22 @@ const experiences=[
     title:'Software Quality Engineer',
     body:'Embedded within XPO Logistics Europe through Infosys Limited, supporting the delivery of enterprise logistics and order management platforms across the UK, France, and Spain. Worked closely with business stakeholders, engineering teams, and project managers across 40+ Agile sprint cycles, blending a QA foundation with growing business analysis responsibility — requirements capture, process analysis, and stakeholder coordination.',
     highlights:[
-      'Supported requirements gathering and documentation across four operational workflow areas, translating business needs into user stories and acceptance criteria for engineering teams',
+      'Supported requirements gathering when covering a colleague’s production testing and in migration flow-mapping meetings, translating business needs into user stories and acceptance criteria for engineering teams',
       'Contributed to AS-IS / TO-BE process mapping and gap analysis across 15–20 integrated supply chain workflows',
       'Participated in Agile ceremonies — sprint planning, backlog refinement, retrospectives — across 40+ sprint cycles',
       'Supported UAT coordination including test scenario writing, defect tracking, and pre-go-live validation',
       'Led structured root cause analysis during a critical security-driven migration, identifying an undocumented system dependency and enabling rapid stakeholder alignment',
       'Analysed operational and system data using SQL, Kibana, and Elasticsearch to support evidence-based prioritisation',
-      'Reduced defect rates by 35–40% across 3–4 integrated applications by designing and automating test cases',
-      'Coordinated daily with operations, finance, and IT stakeholders across three distinct European markets'
+      'Reduced defect rates by 35–40% across 3–4 integrated applications, working as part of the team, by designing and automating test cases',
+      'Created and executed manual test cases across 15–20 integrated workflows, and verified ServiceNow tickets against user stories',
+      'Automated API tests in C#, supported by Postman and SoapUI',
+      'Created and maintained Jenkins jobs and pipelines that triggered automation suites and updated Jira',
+      'After moving to the integration team, led automation for three other teams',
+      'Built Excel reporting (pivot tables, lookups, Power Query), giving stakeholders visibility across 40+ delivery cycles',
+      'Mentored junior colleagues on test design and automation, and reviewed their code',
+      'Coordinated 4–6 teams per sprint across three European markets, escalating system issues to the right owners'
     ],
-    tags:['SQL','Jira','Confluence','Kibana','Elasticsearch','SAP ERP','Selenium','C#','Jenkins','Agile','Scrum','UAT']
+    tags:['SQL','Jira','Confluence','ServiceNow','Kibana','Elasticsearch','SAP ERP','Selenium','C#','Postman','SoapUI','Jenkins','Excel','Agile','Scrum','UAT']
   },
   {
     num:'Sep 2025 — Present · Godalming, Surrey',
@@ -1103,13 +1120,13 @@ const education=[
     body:'A postgraduate programme at the University of Surrey combining statistical modelling, data analytics, and business strategy. The dissertation applied advanced quantitative methods to a live, real-world question in financial services — how transparency and perceived control affect user trust in AI-driven digital systems. Achieved Distinction, the highest classification awarded.',
     highlights:[
       'Achieved Distinction with a final mark of 73.83% — the top grade classification at the University of Surrey',
-      'Dissertation: examined how transparency and perceived control shape trust and engagement with AI-driven digital systems, using a 150+ respondent survey',
+      'Dissertation: examined how transparency and perceived control shape trust and engagement with AI-driven digital systems, using a 140+ respondent survey',
       'Applied multiple regression, mediation analysis, moderation analysis, and robustness checks in RStudio',
       'Translated complex statistical outputs into structured, non-technical reports for a business audience',
-      'Core modules covered data visualisation, ETL processes, business intelligence, and applied statistics',
-      'Built working proficiency across RStudio, SQL, Python, Advanced Excel, Stata, SAS, and Power BI'
+      'Coursework covered statistical significance testing, correlation, sampling and distributions, and forecasting',
+      'Used RStudio and Qualtrics for the dissertation, and SAS and Stata in coursework'
     ],
-    tags:['RStudio','SQL','Python','Advanced Excel','Stata','SAS','Power BI','ETL','Data Visualisation','Regression Analysis']
+    tags:['RStudio','Qualtrics','SAS','Stata','Regression Analysis','Survey Design','Statistical Reporting']
   },
   {
     num:'Jul 2017 — Apr 2021 · India',
@@ -1139,13 +1156,13 @@ const skillsData=[
     title:'Business Analysis',
     body:'The foundation of the transition from QA into Business Analysis. Built through 3+ years embedded in enterprise delivery at XPO Logistics Europe, covering the full requirements lifecycle from initial elicitation through to delivered, tested solutions.',
     highlights:[
-      'Requirements Gathering (90%) — captured and documented business needs across four operational workflow areas',
+      'Requirements Gathering (90%) — gathered requirements when covering a colleague’s production testing and in migration flow-mapping meetings',
       'Process Mapping AS-IS/TO-BE (85%) — mapped 15–20 integrated supply chain workflows to identify gaps',
       'User Stories & Acceptance Criteria (88%) — translated business needs into developer-ready specifications',
       'UAT Coordination (82%) — wrote test scenarios and validated solutions before go-live',
-      'Stakeholder Management (85%) — coordinated across operations, finance, and IT in three European markets'
+      'Stakeholder Management (85%) — coordinated 4–6 teams per sprint across three European markets'
     ],
-    tags:['Requirements Gathering','Process Mapping','Gap Analysis','User Stories','Acceptance Criteria','UAT','Stakeholder Management','Workshop Facilitation']
+    tags:['Requirements Gathering','Process Mapping','Gap Analysis','User Stories','Acceptance Criteria','UAT','Stakeholder Management','Flow-Mapping Meetings']
   },
   {
     num:'Delivery Cadence',
@@ -1166,25 +1183,28 @@ const skillsData=[
     body:'A blend of professionally used and academically developed data tools, spanning day-to-day operational analysis at Infosys and advanced statistical work completed during the MSc Business Analytics programme.',
     highlights:[
       'SQL — used professionally for operational and system data analysis at XPO Logistics Europe',
-      'Advanced Excel — used professionally for reporting, tracking, and data validation',
+      'Advanced Excel — pivot tables, lookups and Power Query reporting, giving stakeholders visibility across 40+ delivery cycles',
       'Kibana & Elasticsearch — used professionally to interrogate system logs and trends',
-      'RStudio, SAS & Stata — developed through the MSc dissertation for regression, mediation, and moderation analysis',
-      'Power BI & Python — foundational academic-level exposure, honestly caveated as developing skills'
+      'RStudio — used for the MSc dissertation (regression, mediation, moderation); SAS & Stata — MSc coursework',
+      'Qualtrics — used to build the MSc dissertation survey',
+      'Power BI (foundational, self-taught) & Python (basic) — developing skills'
     ],
-    tags:['SQL','Advanced Excel','Kibana','Elasticsearch','RStudio','SAS','Stata','Power BI','Python']
+    tags:['SQL','Advanced Excel','Kibana','Elasticsearch','RStudio','Qualtrics','SAS','Stata','Power BI','Python']
   },
   {
     num:'Technical Toolkit',
-    title:'Delivery Tools',
+    title:'Testing & Delivery Tools',
     body:'Tools used professionally throughout the software delivery lifecycle at Infosys — from requirements and documentation through to testing, CI/CD, and API validation.',
     highlights:[
       'Jira & Confluence — used daily for backlog management, documentation, and sprint tracking',
       'SharePoint — used for programme documentation and cross-team collaboration',
-      'GitHub & Jenkins — used for version control and CI/CD pipeline integration in test automation work',
-      'Postman — used for API testing and validation',
+      'Jenkins — created and maintained jobs and pipelines that triggered automation suites and updated Jira',
+      'GitHub — code review of junior colleagues’ automation code',
+      'ServiceNow — verified tickets linked to user stories, and tracked defects through triage, retest and closure',
+      'Postman & SoapUI — supported automated API tests written in C#',
       'Selenium — used to build automated test scripts in C# for regression testing'
     ],
-    tags:['Jira','Confluence','SharePoint','GitHub','Jenkins','Postman','Selenium']
+    tags:['Jira','Confluence','SharePoint','ServiceNow','GitHub','Jenkins','Postman','SoapUI','Selenium']
   },
   {
     num:'Sector Context',
@@ -1202,7 +1222,7 @@ const skillsData=[
   {
     num:'Quality Impact',
     title:'Defect Reduction — 35–40%',
-    body:'A structured test automation initiative at XPO Logistics Europe that reduced defect rates by 35–40% across 3–4 integrated applications, directly improving release confidence and reducing go-live risk.',
+    body:'A structured test automation initiative at XPO Logistics Europe that, as part of the team, reduced defect rates by 35–40% across 3–4 integrated applications, directly improving release confidence and reducing go-live risk.',
     highlights:[
       'Designed automated test case frameworks using Selenium with C#',
       'Integrated automated testing into Jenkins CI/CD pipelines for continuous validation',
@@ -1214,10 +1234,10 @@ const skillsData=[
   },
   {
     num:'Academic Depth',
-    title:'Research Depth — 150+ Respondents',
-    body:'The analytical core of the MSc dissertation, investigating how transparency and perceived control shape trust in AI-driven financial systems, using a structured survey across 150+ respondents analysed entirely in RStudio.',
+    title:'Research Depth — 140+ Respondents',
+    body:'The analytical core of the MSc dissertation, investigating how transparency and perceived control shape trust in AI-driven financial systems, using a structured survey across 140+ respondents analysed entirely in RStudio.',
     highlights:[
-      'Designed and distributed a structured survey achieving 150+ responses',
+      'Designed and distributed a structured survey achieving 140+ responses',
       'Applied multiple regression analysis to test primary hypotheses',
       'Conducted mediation analysis to uncover indirect relationships between variables',
       'Applied moderation analysis to test boundary conditions on the core effects',
@@ -1231,7 +1251,7 @@ const skillsData=[
 window.addEventListener('load',()=>{
   const lf=document.getElementById('lf');
   lf.style.width='100%';
-  setTimeout(()=>document.getElementById('loader').classList.add('out'),2000);
+  setTimeout(()=>document.getElementById('loader').classList.add('out'),300);
 });
 
 // CURSOR + SPOTLIGHT
@@ -1257,7 +1277,7 @@ window.addEventListener('scroll',()=>{
 });
 
 // MOBILE NAV
-document.getElementById('nav-toggle').addEventListener('click',()=>document.getElementById('nav-links').classList.toggle('open'));
+document.getElementById('nav-toggle').addEventListener('click',e=>{const open=document.getElementById('nav-links').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',open)});
 document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav-links').classList.remove('open')));
 
 // SECTION DOTS
@@ -1278,7 +1298,7 @@ function updateDots(){
 }
 
 // TYPEWRITER
-const roles=['Business Analyst','Data Analyst','Associate Consultant','Process Analyst','Product Owner'];
+const roles=['Business Analyst','QA Engineer','Data Analyst','Test Analyst','Associate Consultant','Process Analyst','Product Owner'];
 let ri=0,ci=0,deleting=false;
 const tw=document.getElementById('typed-text');
 function typeWrite(){
@@ -1347,6 +1367,7 @@ document.querySelectorAll('.edu-card').forEach(el=>eduObs.observe(el));
 
 // PARTICLE CANVAS
 (function(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   const canvas=document.getElementById('bg-canvas');
   const ctx=canvas.getContext('2d');
   let W,H,pts=[],mouseX=window.innerWidth/2,mouseY=window.innerHeight/2;
@@ -1484,7 +1505,7 @@ document.querySelectorAll('.cc-copyable').forEach(card=>{
 });
 
 // ROLE TICKER
-const tickerRoles=['Business Analyst','Data Analyst','Associate Consultant','Product Owner'];
+const tickerRoles=['Business Analyst','QA Engineer','Data Analyst','Associate Consultant','Product Owner'];
 let tickerIdx=0;
 const tickerEl=document.getElementById('ticker-role');
 const roleTicker=document.getElementById('role-ticker');
@@ -1574,11 +1595,29 @@ certModalClose.addEventListener('click',closeCertModal);
 certOverlay.addEventListener('click',e=>{if(e.target===certOverlay)closeCertModal()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&certOverlay.classList.contains('open'))closeCertModal()});
 
-// LAST UPDATED DATE
-const lastUpdatedEl=document.getElementById('last-updated');
-if(lastUpdatedEl){
-  lastUpdatedEl.textContent=new Date().toLocaleDateString('en-GB',{month:'long',year:'numeric'});
-}
+// ACCESSIBILITY: keyboard access to clickable cards, focus handling in dialogs
+(function(){
+  document.querySelectorAll('[data-proj],[data-exp],[data-edu],[data-skill],.cert-item[data-cert]').forEach(c=>{
+    c.setAttribute('tabindex','0');
+    c.setAttribute('role','button');
+    const t=c.querySelector('.proj-title,.exp-role,.edu-degree,.bento-tag,.cert-name');
+    if(t)c.setAttribute('aria-label',t.textContent.trim()+' (open details)');
+    c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click()}});
+  });
+  let lastFocus=null;
+  [['modal-overlay','modal-close'],['form-modal-overlay','form-modal-close'],['cert-modal-overlay','cert-modal-close']].forEach(([o,c])=>{
+    const ov=document.getElementById(o),cl=document.getElementById(c);
+    if(!ov||!cl)return;
+    new MutationObserver(()=>{
+      if(ov.classList.contains('open')){
+        if(!ov.contains(document.activeElement))lastFocus=document.activeElement;
+        let tries=0;
+        const focusClose=()=>{cl.focus();if(document.activeElement!==cl&&tries++<10)setTimeout(focusClose,60)};
+        focusClose();
+      }else if(lastFocus){lastFocus.focus();lastFocus=null}
+    }).observe(ov,{attributes:true,attributeFilter:['class']});
+  });
+})();
 </script>
 <script data-goatcounter="https://balajisekar.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
